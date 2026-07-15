@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "outdoor_nav"
+version = "0.1.0"
+description = "Procedural outdoor grassland navigation scenarios for quadrupeds in Isaac Lab"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
+
+[tool.setuptools.packages.find]
+include = ["outdoor_nav*"]

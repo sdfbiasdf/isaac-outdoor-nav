@@ -1,0 +1,21 @@
+# Generated artifacts — all reproducible from a seed, and too big for git
+output/
+cosmos_clips/
+*.mp4
+*.npy
+*.npz
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+.~lock.*#
+*~
